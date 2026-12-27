@@ -2,16 +2,20 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"><channel>
 <title>Zeus</title>
 <item>
-<title>Zeus 0.9.0 (16)</title>
-<pubDate>Sat, 26 Dec 2026 20:27:36 +0000</pubDate>
-<sparkle:version>16</sparkle:version>
+<title>Zeus 0.9.0 (16.1)</title>
+<pubDate>Sun, 27 Dec 2026 19:02:22 +0000</pubDate>
+<sparkle:version>16.1</sparkle:version>
 <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
 <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/19px -apple-system;margin:12px 14px}h3{font-size:14px;margin:0 0 6px}h4{font-size:13px;margin:0 0 3px}ul{margin:0 0 9px;padding-left:18px}li{margin-bottom:3px}p{margin:0 0 9px}section{margin-bottom:18px}</style>
+<section><h3>Zeus 0.9.0 (16.1)</h3>
+<h4>New</h4><ul><li>Reports: Currency per source added</li><li>Reports: Missing closing value calculated from the net change or taken from the next period</li></ul>
+<h4>Fixed</h4><ul><li>Help, messages, and settings: Wording clarification and consistency</li><li>Metrics: Window sizing for long source or report names</li><li>Reports: Amount After a Label finds nonmonetary amounts</li><li>Reports: Currency symbols replaced with three-letter codes</li><li>Reports: Message for unsaved values corrected</li><li>Reports: Missing currency added to monetary amounts</li><li>Tables: Zebra striping shape consistency</li><li>Updates: Version moved before Build</li></ul>
+</section>
 <section><h3>Zeus 0.9.0 (16)</h3>
 <h4>New</h4><ul><li>Reports: Footnotes simplified, with the calculation followed by the PDF value</li><li>Reports: Missing opening value calculated from the net change</li><li>Reports: Number format choice, for example 1,234,567.89 or 1 234 567,89</li><li>Rules, reports, and settings: Backup and recovery of damaged files</li><li>Updates: Update check and installation</li></ul>
 <h4>Fixed</h4><ul><li>Reports: Amount Below a Label when the next line starts with a number</li><li>Reports: Footnote months capitalized</li><li>Reports: Rounding of amounts</li></ul>
 </section>]]></description>
-<enclosure url="https://github.com/differentiated-software/zeus-releases/raw/main/zeus_16.zip" type="application/octet-stream" sparkle:edSignature="XmAEdUJ4eLAS/LsaBY4R8IlTn0GtWS5+VgjJ1Cjct6U141cA4IWejGQki5EqK+yiHCNxufuATiXC2ZlArcAQDA==" length="7279314"/>
+<enclosure url="https://github.com/differentiated-software/zeus-releases/raw/main/zeus_16.1.zip" type="application/octet-stream" sparkle:edSignature="X/rdFHYJFZyq73iuDWuPoTBPpwhlHzhnIxFPF7tJ5LfJ7Gr/CyNxgFhtjGT6Bj5K2KHUbKG+DvS4WCMsfGu6AQ==" length="7386545"/>
 </item>
 </channel></rss>
