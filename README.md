@@ -6,9 +6,9 @@ Zeus is an app for the Mac. You download or scan a PDF, for example a bank state
 
 **Example**
 
-1. You download a bank statement. Its name is `eStatement_8841.pdf`.
+1. You download a bank statement. Its name is “eStatement_8841.pdf”.
 2. Zeus finds the name of the bank and the date in the PDF.
-3. Zeus files the PDF in your bank folder as `20261130_statement_bank savings.pdf`.
+3. Zeus files the PDF in your bank folder as “20261130_statement_bank savings.pdf”.
 
 You choose the folder and the form of the name.
 
@@ -33,24 +33,24 @@ You choose the folder and the form of the name.
    - a. **A service on the internet:** Anthropic, DeepSeek, Google, Groq, Mistral, OpenAI, OpenRouter, or xAI. You need an API key, which is a password that lets Zeus use the service. Zeus shows you how to get one.
    - b. **Ollama, on your Mac:** Ollama is free and needs no API key.
 
-**What the AI costs:** you pay the AI service, not Zeus. With Claude Haiku 5.5, the model that Zeus suggests, 100 PDFs cost about USD 0.03 to file. Reports cost extra, because Zeus reads the PDFs again to get the numbers. Zeus shows you the cost.
+**What the AI costs:** you pay the AI service, not Zeus. With “Claude Haiku 5.5”, the model that Zeus suggests, 100 PDFs cost about USD 0.03 to file. Reports cost extra, because Zeus reads the PDFs again to get the numbers. Zeus shows you the cost.
 
 ## Your privacy
 
 1. **What leaves your Mac:**
    - a. The AI service that you choose gets the text of each PDF that Zeus reads. For some scans, the service also gets a picture of one page. Read the privacy rules of the service before you choose it.
-   - b. Three websites give Zeus public information: frankfurter.dev gives exchange rates, github.com gives new versions of Zeus, and models.dev gives the prices of the AI models. They get nothing from your PDFs.
+   - b. Three websites give Zeus public information: frankfurter.dev gives exchange rates, github.com gives new versions of Zeus, and models.dev gives the prices of the AI models. They get no text and no amounts from your PDFs.
    - c. The maker of Zeus gets nothing.
 2. **With Ollama,** the text of your PDFs does not leave your Mac.
 3. **What stays on your Mac:** your PDFs, the lists, and the reports. Your password and your API key are in your keychain, which macOS encrypts.
 
 ## Install Zeus
 
-1. Double-click the zip file that you downloaded, then drag Zeus to your Applications folder.
+1. Double-click the zip file that you downloaded, then drag Zeus to your “Applications” folder.
 2. Open Zeus. macOS shows a warning, because this test version is not registered with Apple. Close the warning.
 3. Go to Apple menu > System Settings > Privacy & Security > Security, then click Open Anyway. Enter your login password, then click OK. The Open Anyway button shows for about one hour after step 2.
 
-**Before you open Zeus:** Zeus starts to watch your Downloads folder immediately. Until you add a rule, each new PDF stays there, and Zeus asks you to add rules. After you add a rule, Zeus moves each PDF that matches no rule to your Desktop. To stop this, turn off Process PDFs Added to the Watched Folder in Settings > General.
+**Before you open Zeus:** Zeus starts to watch your “Downloads” folder immediately. Until you add a rule, each new PDF stays there, and Zeus asks you to add rules. After you add a rule, Zeus moves each PDF that matches no rule to your “Desktop”. To stop this, turn off Process PDFs Added to the Watched Folder in Settings > General.
 
 ## Set up Zeus
 
@@ -65,7 +65,7 @@ You choose the folder and the form of the name.
    - d. **Open at Login:** Zeus opens when you log in to your Mac.
 6. Put a PDF in the Watched Folder. Zeus files the PDF, then asks if you want to open it.
 
-For the full steps, go to Help > Zeus Help and read "Start here".
+For the full steps, go to Help > Zeus Help and read Start here.
 
 ## Questions
 
