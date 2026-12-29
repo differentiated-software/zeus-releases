@@ -2,12 +2,16 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"><channel>
 <title>Zeus</title>
 <item>
-<title>Zeus 0.9.0 (17.1)</title>
-<pubDate>Mon, 28 Dec 2026 17:13:53 +0000</pubDate>
-<sparkle:version>17.1</sparkle:version>
+<title>Zeus 0.9.0 (17.2)</title>
+<pubDate>Tue, 29 Dec 2026 01:17:29 +0000</pubDate>
+<sparkle:version>17.2</sparkle:version>
 <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
 <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/19px -apple-system;margin:12px 14px}h3{font-size:14px;margin:0 0 6px}h4{font-size:13px;margin:0 0 3px}ul{margin:0 0 9px;padding-left:18px}li{margin-bottom:3px}p{margin:0 0 9px}section{margin-bottom:18px}</style>
+<section><h3>Zeus 0.9.0 (17.2)</h3>
+<h4>New</h4><ul><li>None</li></ul>
+<h4>Fixed</h4><ul><li>Reports: Sources and Values interface</li><li>Sidebar: Page loading and icons</li></ul>
+</section>
 <section><h3>Zeus 0.9.0 (17.1)</h3>
 <h4>New</h4><ul><li>None</li></ul>
 <h4>Fixed</h4><ul><li>Reports: New report with no sources</li><li>Reports: Period Summary with Rows as Sources</li></ul>
@@ -21,9 +25,9 @@
 <h4>Fixed</h4><ul><li>Help, messages, and settings: Wording clarification and consistency</li><li>Metrics: Window sizing for long source or report names</li><li>Reports: Amount After a Label finds nonmonetary amounts</li><li>Reports: Currency symbols replaced with three-letter codes</li><li>Reports: Message for unsaved values corrected</li><li>Reports: Missing currency added to monetary amounts</li><li>Tables: Zebra striping shape consistency</li><li>Updates: Version moved before Build</li></ul>
 </section>
 <section><h3>Zeus 0.9.0 (16)</h3>
-<h4>New</h4><ul><li>Reports: Footnotes simplified, with the calculation followed by the PDF value</li><li>Reports: Missing opening value calculated from the net change</li><li>Reports: Number format choice, for example 1,234,567.89 or 1 234 567,89</li><li>Rules, reports, and settings: Backup and recovery of damaged files</li><li>Updates: Update check and installation</li></ul>
+<h4>New</h4><ul><li>Reports: Footnote simplification</li><li>Reports: Missing opening value calculated from the net change</li><li>Reports: Number format choice</li><li>Rules, reports, and settings: Damaged file recovery</li><li>Updates: Update check and installation</li></ul>
 <h4>Fixed</h4><ul><li>Reports: Amount Below a Label when the next line starts with a number</li><li>Reports: Footnote months capitalized</li><li>Reports: Rounding of amounts</li></ul>
 </section>]]></description>
-<enclosure url="https://github.com/differentiated-software/zeus-releases/raw/main/zeus_17.1.zip" type="application/octet-stream" sparkle:edSignature="Zjh23Ac1wYO/S2lsA1lWQa+BS5Y+IBhDedKnNcMOkfFUMrNJ82B42N5U5CD6c766B1V115KLUoUd/hoNXC2aAQ==" length="7982244"/>
+<enclosure url="https://github.com/differentiated-software/zeus-releases/releases/download/17.2/zeus_17.2.zip" type="application/octet-stream" sparkle:edSignature="ywwFNve3ILGEUhqwnV4x/0vx1rO/0Llw+/K0TZSBp+fyTEvL/31bfUSfDj85iuHLsN3OtCPaq4PCO4QJWFKTCg==" length="7988294"/>
 </item>
 </channel></rss>
