@@ -2,12 +2,16 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"><channel>
 <title>Zeus</title>
 <item>
-<title>Zeus 0.9.0 (17.2)</title>
-<pubDate>Tue, 29 Dec 2026 01:17:29 +0000</pubDate>
-<sparkle:version>17.2</sparkle:version>
+<title>Zeus 0.9.0 (18)</title>
+<pubDate>Fri, 01 Jan 2027 13:59:05 +0000</pubDate>
+<sparkle:version>18</sparkle:version>
 <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-<description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/19px -apple-system;margin:12px 14px}h3{font-size:14px;margin:0 0 6px}h4{font-size:13px;margin:0 0 3px}ul{margin:0 0 9px;padding-left:18px}li{margin-bottom:3px}p{margin:0 0 9px}section{margin-bottom:18px}</style>
+<description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/19px -apple-system;margin:12px 14px}h3{font-size:17px;line-height:22px;margin:0 0 8px}h4{font-size:13px;margin:0 0 3px}ul{margin:0 0 9px;padding-left:18px}li{margin-bottom:3px}p{margin:0 0 9px}section{margin-bottom:18px}section+section{border-top:1px solid rgba(128,128,128,.4);padding-top:16px}</style>
+<section><h3>Zeus 0.9.0 (18)</h3>
+<h4>New</h4><ul><li>Compression: Engine and size reduction</li><li>Compression: Integrity check</li><li>Reports: Chart footnotes</li><li>Reports: Charts in Home Currency and Source Currency</li><li>Reports: Missing amounts calculated</li><li>Reports: Table in Home Currency and Source Currency</li><li>Reports: Value list in chart window</li></ul>
+<h4>Fixed</h4><ul><li>Reports: Chart amounts at the pointer</li><li>Reports: Chart title consistency</li><li>Reports: Discrepancy checks all amounts</li><li>Reports: Foreign Exchange footnotes on each chart</li><li>Reports: Missing value messages</li><li>Reports: PDFs read on each request</li><li>Reports: Period Summary opening balance</li><li>Reports: Statement month</li><li>Reports: Values with same name</li><li>Reports and settings: Exchange rate format</li><li>Reports and settings: Warning message location</li><li>Rules: Date determination</li><li>Rules: PDFs with no date</li><li>Updates: Build number</li></ul>
+</section>
 <section><h3>Zeus 0.9.0 (17.2)</h3>
 <h4>New</h4><ul><li>None</li></ul>
 <h4>Fixed</h4><ul><li>Reports: Sources and Values interface</li><li>Sidebar: Page loading and icons</li></ul>
@@ -17,7 +21,7 @@
 <h4>Fixed</h4><ul><li>Reports: New report with no sources</li><li>Reports: Period Summary with Rows as Sources</li></ul>
 </section>
 <section><h3>Zeus 0.9.0 (17)</h3>
-<h4>New</h4><ul><li>Reports: Charts</li><li>Reports: Missing opening or closing value taken from an adjacent period outside the Period</li><li>Reports: Multiple currencies per source</li><li>Reports: Period summary with the change, the total, or both</li><li>Reports: Sources across the top of the table</li><li>Reports: Totals of all sources combined in the Home Currency</li></ul>
+<h4>New</h4><ul><li>Reports: Charts</li><li>Reports: Missing opening or closing value taken from an adjacent period outside the Period</li><li>Reports: Multiple currencies per source</li><li>Reports: Period summary with the change, the total, or both</li><li>Reports: Sources across the top of the table</li><li>Reports: Totals of all sources combined in Home Currency</li></ul>
 <h4>Fixed</h4><ul><li>Help, messages, and settings: Quotation mark consistency</li><li>Messages: Secure internet connection failure</li><li>Reports: Message for a report with no sources or no values</li><li>Reports: Multiple PDFs from one source in the same month</li><li>Reports: Oldest month always first</li><li>Reports: Report creation failure</li><li>Reports: Report tab renamed Table</li><li>Reports: Rows listed before columns</li><li>Reports: Show Headings</li><li>Reports: Source order consistent in every month</li><li>Reports: Table section renamed Sources and Values</li><li>Settings: Actionable PDFs and Filed PDFs File Names, Log Folder, and Metrics File Path removed</li><li>Settings: Cost Estimate moved from Metrics to General, and renamed Currencies</li></ul>
 </section>
 <section><h3>Zeus 0.9.0 (16.1)</h3>
@@ -28,6 +32,6 @@
 <h4>New</h4><ul><li>Reports: Footnote simplification</li><li>Reports: Missing opening value calculated from the net change</li><li>Reports: Number format choice</li><li>Rules, reports, and settings: Damaged file recovery</li><li>Updates: Update check and installation</li></ul>
 <h4>Fixed</h4><ul><li>Reports: Amount Below a Label when the next line starts with a number</li><li>Reports: Footnote months capitalized</li><li>Reports: Rounding of amounts</li></ul>
 </section>]]></description>
-<enclosure url="https://github.com/differentiated-software/zeus-releases/releases/download/17.2/zeus_17.2.zip" type="application/octet-stream" sparkle:edSignature="ywwFNve3ILGEUhqwnV4x/0vx1rO/0Llw+/K0TZSBp+fyTEvL/31bfUSfDj85iuHLsN3OtCPaq4PCO4QJWFKTCg==" length="7988294"/>
+<enclosure url="https://github.com/differentiated-software/zeus-releases/releases/download/18/zeus_18.zip" type="application/octet-stream" sparkle:edSignature="C9CAzByYbQYLWtmbGx4gBtwA7FaPwLkNu7IWEuMwRxbCFfaou9voPz7yCCryMM8p9KrAjmsLqMuBUirLSKvFBw==" length="9222121"/>
 </item>
 </channel></rss>

@@ -93,4 +93,4 @@ Go to Help > Zeus Help first. If you still have a problem, open an issue in this
 
 ## Licenses
 
-Zeus does not have its own license yet. Zeus includes four other products: qpdf (Apache License 2.0), OpenSSL (Apache License 2.0), libjpeg-turbo (BSD-style and IJG licenses), and Sparkle (MIT, BSD-style, and zlib-style licenses). You can read their licenses in Zeus, on the Licenses page.
+Zeus does not have its own license yet. Zeus includes five other products: HarfBuzz (MIT-style license), qpdf (Apache License 2.0), OpenSSL (Apache License 2.0), libjpeg-turbo (BSD-style and IJG licenses), and Sparkle (MIT, BSD-style, and zlib-style licenses). You can read their licenses in Zeus, on the Licenses page.
