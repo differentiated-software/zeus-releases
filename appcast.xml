@@ -2,12 +2,16 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"><channel>
 <title>Zeus</title>
 <item>
-<title>Zeus 0.9.0 (18)</title>
-<pubDate>Fri, 01 Jan 2027 13:59:05 +0000</pubDate>
-<sparkle:version>18</sparkle:version>
+<title>Zeus 0.9.0 (18.1)</title>
+<pubDate>Fri, 01 Jan 2027 19:41:56 +0000</pubDate>
+<sparkle:version>18.1</sparkle:version>
 <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
 <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/19px -apple-system;margin:12px 14px}h3{font-size:17px;line-height:22px;margin:0 0 8px}h4{font-size:13px;margin:0 0 3px}ul{margin:0 0 9px;padding-left:18px}li{margin-bottom:3px}p{margin:0 0 9px}section{margin-bottom:18px}section+section{border-top:1px solid rgba(128,128,128,.4);padding-top:16px}</style>
+<section><h3>Zeus 0.9.0 (18.1)</h3>
+<h4>New</h4><ul><li>Help: Reformatted and reworded, with screenshots</li></ul>
+<h4>Fixed</h4><ul><li>None</li></ul>
+</section>
 <section><h3>Zeus 0.9.0 (18)</h3>
 <h4>New</h4><ul><li>Compression: Engine and size reduction</li><li>Compression: Integrity check</li><li>Reports: Chart footnotes</li><li>Reports: Charts in Home Currency and Source Currency</li><li>Reports: Missing amounts calculated</li><li>Reports: Table in Home Currency and Source Currency</li><li>Reports: Value list in chart window</li></ul>
 <h4>Fixed</h4><ul><li>Reports: Chart amounts at the pointer</li><li>Reports: Chart title consistency</li><li>Reports: Discrepancy checks all amounts</li><li>Reports: Foreign Exchange footnotes on each chart</li><li>Reports: Missing value messages</li><li>Reports: PDFs read on each request</li><li>Reports: Period Summary opening balance</li><li>Reports: Statement month</li><li>Reports: Values with same name</li><li>Reports and settings: Exchange rate format</li><li>Reports and settings: Warning message location</li><li>Rules: Date determination</li><li>Rules: PDFs with no date</li><li>Updates: Build number</li></ul>
@@ -32,6 +36,6 @@
 <h4>New</h4><ul><li>Reports: Footnote simplification</li><li>Reports: Missing opening value calculated from the net change</li><li>Reports: Number format choice</li><li>Rules, reports, and settings: Damaged file recovery</li><li>Updates: Update check and installation</li></ul>
 <h4>Fixed</h4><ul><li>Reports: Amount Below a Label when the next line starts with a number</li><li>Reports: Footnote months capitalized</li><li>Reports: Rounding of amounts</li></ul>
 </section>]]></description>
-<enclosure url="https://github.com/differentiated-software/zeus-releases/releases/download/18/zeus_18.zip" type="application/octet-stream" sparkle:edSignature="C9CAzByYbQYLWtmbGx4gBtwA7FaPwLkNu7IWEuMwRxbCFfaou9voPz7yCCryMM8p9KrAjmsLqMuBUirLSKvFBw==" length="9222121"/>
+<enclosure url="https://github.com/differentiated-software/zeus-releases/releases/download/18.1/zeus_18.1.zip" type="application/octet-stream" sparkle:edSignature="8ODe9VM/eJK1YIu0vL1GdMZhvKV3WINvZr+apZixfXRDuO6/D/PaA+twkvaUe7gpuOYNZ2Qykr8oRBmH2DWuAg==" length="17733502"/>
 </item>
 </channel></rss>
